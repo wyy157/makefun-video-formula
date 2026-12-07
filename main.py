@@ -2,6 +2,7 @@
 """make.fun entry: Best AI Video Formula for Animation - Lock Character, Sound & Quality.
 
 Writes the winning formula to /output/entry.txt (1-1000 chars, UTF-8).
+Gate: entry must be UTF-8 text of 1 to 1000 characters, not only whitespace.
 Stdlib only.
 """
 
@@ -24,6 +25,7 @@ def main() -> None:
     assert ENTRY.strip(), "entry must not be only whitespace"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        # Write the entry verbatim, exactly as defined above.
         f.write(ENTRY)
     print(f"wrote /output/entry.txt ({len(ENTRY)} chars)")
 
